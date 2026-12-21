@@ -1,0 +1,12 @@
+{
+  "name": "library-homepage",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "tailwindcss -i ./src/styles.css -o ./dist/output.css --watch",
+    "build": "tailwindcss -i ./src/styles.css -o ./dist/output.css"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

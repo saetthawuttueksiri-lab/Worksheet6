@@ -3,34 +3,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ห้องสมุดวิทยาลัย</title>
-  <link rel="stylesheet" href="style.css">
+  <title>หน้าแรกห้องสมุด</title>
+  <link href="./dist/output.css" rel="stylesheet">
 </head>
-<body>
-  <header>
-    <h1>ห้องสมุดวิทยาลัย</h1>
+<body class="flex min-h-screen flex-col bg-gray-100 text-gray-800">
+  <header class="flex flex-col items-center gap-3 bg-blue-600 p-4 text-white sm:flex-row sm:justify-between">
+    <h1 class="text-xl font-bold">ห้องสมุดวิทยาลัย</h1>
     <nav>
-      <ul>
-        <li><a href="#home">หน้าแรก</a></li>
-        <li><a href="#books">หนังสือ</a></li>
-        <li><a href="#about">เกี่ยวกับเรา</a></li>
+      <ul class="flex gap-4">
+        <li><a href="index.html" class="hover:underline">หน้าแรก</a></li>
+        <li><a href="index.html#books" class="hover:underline">หนังสือ</a></li>
+        <li><a href="login.html" class="hover:underline">เข้าสู่ระบบ</a></li>
       </ul>
     </nav>
   </header>
 
-  <main id="home">
-    <section>
-      <h2>ยินดีต้อนรับ</h2>
-      <p>ยินดีต้อนรับสู่ห้องสมุดวิทยาลัย แหล่งเรียนรู้สำหรับนักศึกษา</p>
+  <main class="mx-auto w-full max-w-5xl flex-1 p-4 md:p-8">
+    <section class="mb-8 text-center md:text-left">
+      <h2 class="mb-2 text-2xl font-bold md:text-4xl">ยินดีต้อนรับ</h2>
+      <p class="text-gray-600">เว็บไซต์ห้องสมุดเพื่อการเรียนรู้</p>
     </section>
-    <section id="books">
-      <h2>หนังสือแนะนำ</h2>
-      <p>พบกับหนังสือและสื่อการเรียนรู้ที่น่าสนใจ</p>
+    <section id="books" class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <article class="rounded bg-white p-4 shadow">
+        <h3 class="mb-2 text-lg font-bold">การพัฒนาเว็บแอปพลิเคชัน</h3>
+        <p class="mb-4 text-gray-600">พื้นฐาน HTML, CSS และ JavaScript สำหรับผู้เริ่มต้น</p>
+        <button type="button" class="rounded bg-green-700 px-4 py-2 text-white hover:bg-green-800">อ่านเพิ่มเติม</button>
+      </article>
+      <article class="rounded bg-white p-4 shadow">
+        <h3 class="mb-2 text-lg font-bold">TypeScript เบื้องต้น</h3>
+        <p class="mb-4 text-gray-600">ชนิดข้อมูล Interface และการเขียนฟังก์ชันอย่างปลอดภัย</p>
+        <button type="button" class="rounded bg-green-700 px-4 py-2 text-white hover:bg-green-800">อ่านเพิ่มเติม</button>
+      </article>
+      <article class="rounded bg-white p-4 shadow">
+        <h3 class="mb-2 text-lg font-bold">ออกแบบเว็บด้วย Tailwind</h3>
+        <p class="mb-4 text-gray-600">สร้างหน้าเว็บ Responsive ด้วยแนวคิด Utility-First</p>
+        <button type="button" class="rounded bg-green-700 px-4 py-2 text-white hover:bg-green-800">อ่านเพิ่มเติม</button>
+      </article>
     </section>
   </main>
 
-  <footer id="about">
-    <p>© 2025 ห้องสมุดวิทยาลัย</p>
+  <footer class="bg-slate-800 p-4 text-center text-sm text-white">
+    <p>&copy; 2026 ห้องสมุดวิทยาลัย</p>
   </footer>
 </body>
 </html>
